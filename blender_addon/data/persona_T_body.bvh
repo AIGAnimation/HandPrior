@@ -1,0 +1,145 @@
+HIERARCHY
+ROOT Hips
+{
+	OFFSET 0.000000 85.087502 0.000000
+	CHANNELS 6 Xposition Yposition Zposition Xrotation Yrotation Zrotation 
+	JOINT Spine
+	{
+		OFFSET 0.000000 10.360300 0.000000
+		CHANNELS 3 Xrotation Yrotation Zrotation
+		JOINT Spine1
+		{
+			OFFSET 0.000000 10.202900 -1.799050
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT Spine2
+			{
+				OFFSET 0.000000 10.320800 -0.902950
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT Spine3
+				{
+					OFFSET 0.000000 10.360300 0.000000
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					JOINT Neck
+					{
+						OFFSET 0.000000 13.320300 1.332030
+						CHANNELS 3 Xrotation Yrotation Zrotation
+						JOINT Neck1
+						{
+							OFFSET 0.000000 5.076920 0.444175
+							CHANNELS 3 Xrotation Yrotation Zrotation
+							JOINT Head
+							{
+								OFFSET 0.000000 5.018900 0.884975
+								CHANNELS 3 Xrotation Yrotation Zrotation
+								End Site
+								{
+									OFFSET 0.000000 0.000000 0.000000
+								}
+							}
+						}
+					}
+					JOINT RightShoulder
+					{
+						OFFSET 0.000000 9.324230 0.000000
+						CHANNELS 3 Xrotation Yrotation Zrotation
+						JOINT RightArm
+						{
+							OFFSET -16.887199 0.000000 0.000000
+							CHANNELS 3 Xrotation Yrotation Zrotation
+							JOINT RightForeArm
+							{
+								OFFSET -26.430700 0.000000 0.000000
+								CHANNELS 3 Xrotation Yrotation Zrotation
+								JOINT RightHand
+								{
+									OFFSET -23.175200 0.000000 0.000000
+									CHANNELS 3 Xrotation Yrotation Zrotation
+									End Site
+									{
+										OFFSET 0.000000 0.000000 0.000000
+									}
+								}
+							}
+						}
+					}
+					JOINT LeftShoulder
+					{
+						OFFSET 0.000000 9.324230 0.000000
+						CHANNELS 3 Xrotation Yrotation Zrotation
+						JOINT LeftArm
+						{
+							OFFSET 16.887199 0.000000 0.000000
+							CHANNELS 3 Xrotation Yrotation Zrotation
+							JOINT LeftForeArm
+							{
+								OFFSET 26.430700 0.000000 0.000000
+								CHANNELS 3 Xrotation Yrotation Zrotation
+								JOINT LeftHand
+								{
+									OFFSET 23.175200 0.000000 0.000000
+									CHANNELS 3 Xrotation Yrotation Zrotation
+									End Site
+									{
+										OFFSET 0.000000 0.000000 0.000000
+									}
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	JOINT RightUpLeg
+	{
+		OFFSET -8.267750 0.000000 0.000000
+		CHANNELS 3 Xrotation Yrotation Zrotation
+		JOINT RightLeg
+		{
+			OFFSET 0.000000 -43.299702 0.000000
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT RightFoot
+			{
+				OFFSET 0.000000 -37.911701 0.000000
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT RightToeBase
+				{
+					OFFSET 0.000000 -3.876080 15.179900
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					End Site
+					{
+						OFFSET 0.000000 0.000000 0.000000
+					}
+				}
+			}
+		}
+	}
+	JOINT LeftUpLeg
+	{
+		OFFSET 8.267750 0.000000 0.000000
+		CHANNELS 3 Xrotation Yrotation Zrotation
+		JOINT LeftLeg
+		{
+			OFFSET 0.000000 -43.299702 0.000000
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT LeftFoot
+			{
+				OFFSET 0.000000 -37.911701 0.000000
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT LeftToeBase
+				{
+					OFFSET 0.000000 -3.876080 15.179900
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					End Site
+					{
+						OFFSET 0.000000 0.000000 0.000000
+					}
+				}
+			}
+		}
+	}
+}
+MOTION
+Frames: 1
+Frame Time: 0.033333
+20.649900 88.108902 40.687901 -179.407404 -25.236247 179.973982 1.226807 0.740186 0.432600 1.226615 0.699694 0.495501 7.400307 0.453604 -3.019704 -0.000000 0.000000 0.000000 5.743000 0.697629 -3.610722 -0.000000 0.000000 0.000000 -6.002136 -0.751303 10.121872 7.681762 5.769429 12.260062 -20.855709 -6.995150 71.227952 16.451306 17.328644 -5.026319 1.228461 1.686369 -36.073770 7.022788 -6.673466 -10.261730 -16.689951 -2.178423 -70.043739 27.127876 -17.054147 8.544532 0.896910 -2.261286 21.652812 -0.418670 -18.304058 0.968348 5.531799 0.009924 0.000080 -5.619040 -16.797946 -5.011809 -0.000000 0.000000 0.000000 -5.589940 17.670940 4.734732 15.344197 -0.008931 -0.000112 -3.263457 5.019840 4.372676 -0.000000 0.000000 0.000000 

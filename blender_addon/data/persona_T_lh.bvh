@@ -1,0 +1,120 @@
+HIERARCHY
+ROOT LeftHand
+{
+	OFFSET 23.175200 0.000000 0.000000
+	CHANNELS 6 Xposition Yposition Zposition Xrotation Yrotation Zrotation 
+	JOINT LeftHandMiddle1
+	{
+		OFFSET 8.960750 0.000000 0.000000
+		CHANNELS 3 Xrotation Yrotation Zrotation
+		JOINT LeftHandMiddle2
+		{
+			OFFSET 4.732830 0.000000 0.000000
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT LeftHandMiddle3
+			{
+				OFFSET 3.072300 0.000000 0.000000
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				End Site
+				{
+					OFFSET 0.000000 0.000000 0.000000
+				}
+			}
+		}
+	}
+	JOINT LeftHandRing
+	{
+		OFFSET 0.243225 -0.243225 -0.824000
+		CHANNELS 3 Xrotation Yrotation Zrotation
+		JOINT LeftHandRing1
+		{
+			OFFSET 7.903920 0.000000 -0.713275
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT LeftHandRing2
+			{
+				OFFSET 4.384920 0.000000 -0.395700
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT LeftHandRing3
+				{
+					OFFSET 2.939870 0.000000 -0.265300
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					End Site
+					{
+						OFFSET 0.000000 0.000000 0.000000
+					}
+				}
+			}
+		}
+		JOINT LeftHandPinky
+		{
+			OFFSET 0.168175 -0.243225 -0.842525
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT LeftHandPinky1
+			{
+				OFFSET 6.465230 0.000000 -1.445750
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT LeftHandPinky2
+				{
+					OFFSET 3.472850 0.000000 -0.776600
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					JOINT LeftHandPinky3
+					{
+						OFFSET 2.237850 0.000000 -0.500425
+						CHANNELS 3 Xrotation Yrotation Zrotation
+						End Site
+						{
+							OFFSET 0.000000 0.000000 0.000000
+						}
+					}
+				}
+			}
+		}
+	}
+	JOINT LeftHandIndex
+	{
+		OFFSET 0.243225 -0.243225 0.824000
+		CHANNELS 3 Xrotation Yrotation Zrotation
+		JOINT LeftHandIndex1
+		{
+			OFFSET 8.683280 0.000000 0.783603
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT LeftHandIndex2
+			{
+				OFFSET 4.553070 0.000000 0.410900
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT LeftHandIndex3
+				{
+					OFFSET 2.719850 0.000000 0.245450
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					End Site
+					{
+						OFFSET 0.000000 0.000000 0.000000
+					}
+				}
+			}
+		}
+		JOINT LeftHandThumb1
+		{
+			OFFSET 0.168175 -0.729653 0.842525
+			CHANNELS 3 Xrotation Yrotation Zrotation
+			JOINT LeftHandThumb2
+			{
+				OFFSET 5.430300 0.000000 1.993300
+				CHANNELS 3 Xrotation Yrotation Zrotation
+				JOINT LeftHandThumb3
+				{
+					OFFSET 3.496070 0.000000 1.283300
+					CHANNELS 3 Xrotation Yrotation Zrotation
+					End Site
+					{
+						OFFSET 0.000000 0.000000 0.000000
+					}
+				}
+			}
+		}
+	}
+}
+MOTION
+Frames: 1
+Frame Time: 0.033333
+-3.125608 86.410385 41.251575 -162.975294 7.847244 124.112050 -0.578770 -0.631061 -42.515584 -0.000001 0.000001 -19.812200 0.000001 -0.000002 -17.946699 -0.000000 0.000000 0.000000 -13.714309 4.810755 -38.493155 -2.463511 0.624933 -28.444830 -1.112584 0.121303 -12.425746 -0.000000 0.000000 0.000000 -20.915552 12.534811 -32.092947 -5.330678 1.161675 -24.549204 -3.992008 0.638312 -18.139608 -0.000000 0.000000 0.000000 2.547151 6.758963 -31.204376 2.272403 -0.526476 -26.064521 0.405646 -0.016027 -4.499097 34.129586 -14.327741 -3.764808 -6.653099 5.653638 13.541212 -1.767895 -3.288422 5.164935 

@@ -1,0 +1,11 @@
+{
+  "window_size": 160,
+  "past_frame": 10,
+  "future_frame": 150,
+  "hand_feat_dim": 114,
+  "body_feat_dim": 240,
+  "num_hand_joints": 19,
+  "num_body_joints": 24,
+  "rot_req": "6d",
+  "num_inference_steps": 50
+}

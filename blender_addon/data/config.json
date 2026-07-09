@@ -1,0 +1,37 @@
+{
+  "arch": {
+    "rot_req": "6d",
+    "latent_dim": 256,
+    "ff_size": 1024,
+    "num_heads": 8,
+    "num_layers": 8,
+    "offset_frame": 1,
+    "past_frame": 10,
+    "future_frame": 150,
+    "dropout": 0.1
+  },
+  "diff": {
+    "num_train_timesteps": 50,
+    "beta_start": 0.00085,
+    "beta_end": 0.012,
+    "beta_schedule": "squaredcos_cap_v2",
+    "prediction_type": "sample"
+  },
+  "trainer": {
+    "epoch": 50,
+    "lr": 0.0001,
+    "batch_size": 1024,
+    "weight_decay": 0.01,
+    "workers": 64,
+    "save_freq": 1,
+    "eval_freq": 1,
+    "load_num": -1,
+    "ema": true,
+    "ema_decay": 0.9999,
+    "cond_mask_prob": 0.1
+  },
+  "name": "future150",
+  "save": "save/ckpt/hand_motion_future150",
+  "data": "data/_processed/persona_T_train.pkl",
+  "device": "cuda"
+}
